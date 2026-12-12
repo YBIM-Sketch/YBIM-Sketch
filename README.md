@@ -4,7 +4,7 @@ Tôi là **Hoàng Y**, phát triển các giải pháp phần mềm tự động
 
 ## 🚀 Hệ sinh thái Phần mềm Nổi bật
 
-*   **[BIM-QAQC](https://github.com/YBIM-Sketch/BIM-QAQC):** Giải pháp chuyên nghiệp phục vụ công tác kiểm định chất lượng mô hình.
+*   **[BIM-QAQC](https://github.com/YBIM-Sketch/BIM-QAQC):** Phần mềm Windows giúp kỹ sư tự kiểm mô hình BIM hạ tầng (IFC) trước khi nộp: kiểm hồ sơ, bóc tách khối lượng, kiểm thông tin LOI theo bộ yêu cầu của dự án, xuất biểu mẫu và xem 3D. Dữ liệu xử lý trên máy, không gửi đi.
 *   **[BIM-QS](https://github.com/YBIM-Sketch/BIM-QS):** Phần mềm độc lập giúp kỹ sư QS trích xuất khối lượng tự động từ các mô hình BIM.
 *   **[YBIM_TDTC](https://github.com/YBIM-Sketch/YBIM_TDTC):** Quản lý Tiến Độ Thi Công BIM 4D/5D
 
